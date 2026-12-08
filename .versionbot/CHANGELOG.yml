@@ -1,4 +1,123 @@
 - commits:
+    - subject: Update layers/meta-balena to 3ef3482bfab3f548da811357da2120ec2133f05e
+      hash: 6de7811e160d0c0cd84eefa82e92aef508e6e5b5
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 3ef3482bfab3f548da811357da2120ec2133f05e
+        changelog-entry: Update layers/meta-balena to 3ef3482bfab3f548da811357da2120ec2133f05e
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "os-helpers: safe-reboot: read every override lock form"
+              hash: 37622d72351b183f271a6d92e95cafca6ba90139
+              body: >
+                safe_reboot reads the raw cloud config from the supervisor dump.
+
+
+                It arrives in several forms:
+
+
+                * As RESIN_OVERRIDE_LOCK "1" from the dashbaord, which failed
+                the
+
+                check for "true".
+
+                * As BALENA_SUPERVISOR_OVERRIDE_LOCK from CLI and API, never
+                read.
+
+
+                In both cases a HUP waited on a held update lock while the
+                supervisor overrode
+
+                it for application updates.
+
+
+                This commit reads the prefixed names and accept the values the
+                supervisor
+
+                treats as true. The safe-reboot test used "true", which hid the
+                failure.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+          version: meta-balena-9.3.4
+          title: ""
+          date: 2026-12-08T17:18:19.589Z
+        - commits:
+            - subject: "initrdscripts: remove clk_ and pd_ignore_unused params before kexec"
+              hash: 203af86ce5c4bfc0e9d9893c9c1cc9be1a3e6a1c
+              body: >
+                On some devices we add clk_ignore_unused and pd_ignore_unsed
+                parameters
+
+                to prevent the bootloader from disabling devices it doesn't have
+
+                the drivers for. That's fine for the bootloader as it's
+                short-lived
+
+                but we don't want it for the final kernel with proper drivers.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Michal Toman <michalt@balena.io>
+                signed-off-by: Michal Toman <michalt@balena.io>
+              author: Michal Toman
+              nested: []
+            - subject: "hup-hooks: reset bootcount after updating the balena bootloader"
+              hash: 4e570b4ea04e989ebffb9b0e0c8a1e18728db8fe
+              body: >
+                Right now updating the balena bootloader during HUP does not
+                reset
+
+                bootcount. This is fine during regular operation, because it is
+
+                always reset to 0 by rollback-clear-bootcount.
+
+
+                There is a corner-case when migrating to the balena bootloader
+                though.
+
+                If the initial update fails for any reason and hits
+                rollback-altboot,
+
+                it leaves a stale bootenv file in the boot partition with
+                bootcount=3
+
+                already set. The rollback itself works and the old OS version
+                comes up
+
+                properly, however a subsequent attempt to update to the balena
+
+                bootloader reuses the stale bootenv file without resetting
+                bootcount.
+
+                That means it starts with bootcount=3 and immediately triggers
+
+                rollback-altboot, without trying to boot once.
+
+
+                This patch makes the HUP hook reset bootcount to 0 after the
+                balena
+
+                bootloader has been updated.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Michal Toman <michalt@balena.io>
+                signed-off-by: Michal Toman <michalt@balena.io>
+              author: Michal Toman
+              nested: []
+          version: meta-balena-9.3.3
+          title: ""
+          date: 2026-12-05T14:25:08.012Z
+  version: 9.3.4
+  title: ""
+  date: 2026-12-08T23:24:26.017Z
+- commits:
     - subject: Update balena-yocto-scripts to bb941fbbf81d3a4dd1837ff211e7bfcb6e737741
       hash: 3056171b193f8a6acf3db4543b4f4c86bbb6e4a8
       body: Update balena-yocto-scripts

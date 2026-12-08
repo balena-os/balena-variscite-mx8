@@ -1,6 +1,27 @@
 Change log
 -----------
 
+# v9.3.4
+## (2026-12-08)
+
+
+<details>
+<summary> Update layers/meta-balena to 3ef3482bfab3f548da811357da2120ec2133f05e [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.3.4
+> ### (2026-12-08)
+> 
+> * os-helpers: safe-reboot: read every override lock form [Alex Gonzalez]
+> 
+> ## meta-balena-9.3.3
+> ### (2026-12-05)
+> 
+> * initrdscripts: remove clk_ and pd_ignore_unused params before kexec [Michal Toman]
+> * hup-hooks: reset bootcount after updating the balena bootloader [Michal Toman]
+> 
+
+</details>
+
 # v9.3.2+rev2
 ## (2026-12-08)
 
