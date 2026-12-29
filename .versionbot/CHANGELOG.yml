@@ -1,4 +1,66 @@
 - commits:
+    - subject: Update layers/meta-balena to 2d1e73a460b8ac2f9eb8afb529ce3a4f0fbdaa4e
+      hash: 9cd1391dcdd71a7731a5ba7fa73ad69246725264
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 2d1e73a460b8ac2f9eb8afb529ce3a4f0fbdaa4e
+        changelog-entry: Update layers/meta-balena to 2d1e73a460b8ac2f9eb8afb529ce3a4f0fbdaa4e
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: fix verification of KERNEL_CERT during flashing
+              hash: 75a528192f21f011a8937e78ce592bcaa6d7c2fc
+              body: >
+                An empty KERNEL_CERT (no match in the kernel keyring) would
+                produce
+
+                echo "" | wc -l = 1, so a empty KERNEL_CERT would have let the
+
+                flashing of a non balenaOS happen.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+                signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+              author: Yann CARDAILLAC
+              nested: []
+          version: meta-balena-9.4.8
+          title: ""
+          date: 2026-12-29T14:03:19.804Z
+        - commits:
+            - subject: sanitize upgrade_available
+              hash: 4b32ddd4ae975ea8e7802215102e229cf718eccd
+              body: ""
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+                signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+              author: Yann CARDAILLAC
+              nested: []
+          version: meta-balena-9.4.7
+          title: ""
+          date: 2026-12-23T11:13:34.705Z
+        - commits:
+            - subject: fix kirstone exposure to cve-2026-13595
+              hash: e488c391b9b5e517280a3c3771abd288041d3230
+              body: |
+                backport patch https://github.com/util-linux/util-linux/commit/c0186f14fbdb02f64c8e0ba701ce727ea764ff4c
+                that fixes cve-2026-13595
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+                signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+              author: Yann CARDAILLAC
+              nested: []
+          version: meta-balena-9.4.6
+          title: ""
+          date: 2026-12-22T14:20:57.290Z
+  version: 9.4.8
+  title: ""
+  date: 2026-12-29T20:33:46.591Z
+- commits:
     - subject: Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166
       hash: a1e54bc06822b4302e0575e96192277d33d0c488
       body: Update balena-yocto-scripts
