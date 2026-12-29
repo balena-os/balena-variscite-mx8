@@ -1,4 +1,56 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166
+      hash: a1e54bc06822b4302e0575e96192277d33d0c488
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166
+        changelog-entry: Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update Lock file maintenance
+              hash: f1db78d8b77a734aac6756f16f4ca6b20d52293b
+              body: |
+                Update 
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.45.4
+          title: ""
+          date: 2026-12-29T03:01:46.366Z
+        - commits:
+            - subject: Update aws/aws-cli to v2.44.9
+              hash: 9c52677ffe21b2f1459efd47f9799ca99b23db62
+              body: |
+                Update aws/aws-cli from 2.41.2 to 2.44.9
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.45.3
+          title: ""
+          date: 2026-12-28T22:06:59.740Z
+        - commits:
+            - subject: Update BALENA_CLI_VERSION to v26.1.1
+              hash: 01ca254c36020bd9404e2ff74b549e6fdf684b91
+              body: >
+                This version includes support for profiles on `balena-deploy`
+                and  runtime property parsing.
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: Kyle Harding
+              nested: []
+          version: balena-yocto-scripts-1.45.2
+          title: ""
+          date: 2026-12-24T15:08:02.106Z
+  version: 9.4.5+rev1
+  title: ""
+  date: 2026-12-29T10:10:23.206Z
+- commits:
     - subject: Update layers/meta-balena to 19a92648fe89108270f96a9d50da5b423b57829b
       hash: 89728c710a966d05896682aeda36933f28ca83ab
       body: Update layers/meta-balena

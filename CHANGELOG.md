@@ -1,6 +1,31 @@
 Change log
 -----------
 
+# v9.4.5+rev1
+## (2026-12-29)
+
+
+<details>
+<summary> Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166 [balena-renovate[bot]] </summary>
+
+> ## balena-yocto-scripts-1.45.4
+> ### (2026-12-29)
+> 
+> * Update Lock file maintenance [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.45.3
+> ### (2026-12-28)
+> 
+> * Update aws/aws-cli to v2.44.9 [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.45.2
+> ### (2026-12-24)
+> 
+> * Update BALENA_CLI_VERSION to v26.1.1 [Kyle Harding]
+> 
+
+</details>
+
 # v9.4.5
 ## (2026-12-22)
 
